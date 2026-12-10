@@ -21,3 +21,9 @@ Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
+
+# Library: lock file is ignored by consumers
+composer.lock
+
+# IDE
+/.idea/
